@@ -10,7 +10,7 @@ Issue | Size | Summary | Notes
 [#393](../issues/393) | M | ''
 [#450](../issues/450) | S | Depositor explanation text
 [#449](../issues/449) | S | Update citation label | Merge existing fix
-[#447](../issues/447) | XL | Remove proxy behavior | Split into two issues: one tech for the sprint, other for larger feature planning
+[#447](../issues/447) | XL | "Remove proxy" behavior | Split into two issues: one tech for the sprint, other for larger feature planning
 [#445](../issues/445) | M | Deposit agreement enforcement | Where are the real authz checks?
 [#441](../issues/441) | L | Show Deposit button/links | May have to maintain a change running counter to Sufia defaults
 [#333](../issues/333) | L | Inactive license edit workflow | Possible gem change, may have picked it up already; need to test
