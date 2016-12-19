@@ -1,1 +1,1 @@
-Running in development mode: bundle install --without production --path=.bundle
+Running in development mode: bundle install --without production --path=.bundle (Useful when gems like ClamAV is added in production block)
