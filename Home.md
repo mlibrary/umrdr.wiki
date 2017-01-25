@@ -4,3 +4,6 @@
 
 # Developer Notes
 * [Development Environment Notes](Dev Env Notes)
+
+# FAQ
+* [Frequently Asked Questions](FAQ)
