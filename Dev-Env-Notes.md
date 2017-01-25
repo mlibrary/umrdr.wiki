@@ -1,5 +1,8 @@
 # GitHub Tip
+Fork https://github.com/mlibrary/umrdr.git
+
 ```
+git clone https://github.com/<your_github>/umrdr.git
 git remote add upstream https://github.com/mlibrary/umrdr.git
 ```
 Repeat after me...   
