@@ -1,4 +1,4 @@
-# git remote add upstream
+# GitHub Tip
 git remote add upstream https://github.com/mlibrary/umrdr.git
 
 # Bundler Tip
