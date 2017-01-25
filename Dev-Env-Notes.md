@@ -2,6 +2,10 @@
 ```
 git remote add upstream https://github.com/mlibrary/umrdr.git
 ```
+Repeat after me...   
+* pull from upstream  
+* push to origin
+* create pull request from origin to upstream   
 
 # Bundler Tip
 Running in development mode: 
