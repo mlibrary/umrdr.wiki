@@ -1,6 +1,13 @@
 # git remote add upstream
 git remote add upstream https://github.com/mlibrary/umrdr.git
 
+# Bundler Tip
+Running in development mode: 
+```
+bundle install --without production --path=.bundle 
+```
+(Useful when gems like ClamAV is added in production block)
+
 # Need only do once
 ```
 cd ~/umrdr/config
