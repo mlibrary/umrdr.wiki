@@ -1,5 +1,7 @@
 # GitHub Tip
+```
 git remote add upstream https://github.com/mlibrary/umrdr.git
+```
 
 # Bundler Tip
 Running in development mode: 
