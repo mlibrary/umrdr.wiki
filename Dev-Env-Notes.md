@@ -40,8 +40,15 @@ redis-server
 bundle exec rails server
 ```
 # Running tests
-run servers in separate tabs:
+```
+bundle exec rake ci
+```
+Or run servers in separate tabs...
 ```
 bundle exec fcrepo_wrapper -p 8986
 bundle exec solr_wrapper -p 8985 -d solr/config/ --collection_name hydra-test
+```
+...to run individual specs.
+```
+bundle exec rspec ./spec/directory/file_spec.rb
 ```
