@@ -3,7 +3,7 @@ Fork https://github.com/mlibrary/umrdr.git
 
 ```
 git clone https://github.com/<your_github>/umrdr.git
-cd umrdr
+cd /path/to/umrdr
 git remote add upstream https://github.com/mlibrary/umrdr.git
 ```
 Repeat after me...   
@@ -20,7 +20,7 @@ bundle install --without production --path=.bundle
 
 # Need only do once
 ```
-cd ~/umrdr/config
+cd /path/to/umrdr/config
 cp database.yml.sample database.yml
 cp ezid.yml.sample ezid.yml
 cp mcommunity.yml.sample mcommunity.yml
@@ -29,7 +29,7 @@ cp secrets.yml.sample secrets.yml
 cp blacklight.yml.sample blacklight.yml
 cp solr.yml.sample solr.yml
 
-cd ~/umrdr
+cd /path/to/umrdr
 bundle exec rake db:migrate
 ```
 # Running locally (http://localhost:3000/)
