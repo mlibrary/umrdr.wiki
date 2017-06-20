@@ -21,12 +21,13 @@ bundle install --without production --path=.bundle
 # Need only do once
 ```
 cd /path/to/umrdr/config
+cp analytics.yml.sample analytics.yml
+cp blacklight.yml.sample blacklight.yml
 cp database.yml.sample database.yml
 cp ezid.yml.sample ezid.yml
 cp mcommunity.yml.sample mcommunity.yml
 cp redis.yml.sample redis.yml
 cp secrets.yml.sample secrets.yml
-cp blacklight.yml.sample blacklight.yml
 cp solr.yml.sample solr.yml
 
 cd /path/to/umrdr
