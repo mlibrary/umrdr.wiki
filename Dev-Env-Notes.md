@@ -32,6 +32,8 @@ cp solr.yml.sample solr.yml
 
 cd /path/to/umrdr
 bundle exec rake db:migrate
+# Failure to do the following can cause a database uniqueness exception when submitting metadata for an upload
+bundle exec rake hyrax:default_admin_set:create
 ```
 # Running locally (http://localhost:3000/)
 run servers in separate tabs:
