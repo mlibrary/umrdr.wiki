@@ -32,7 +32,8 @@ cp solr.yml.sample solr.yml
 
 cd /path/to/umrdr
 bundle exec rake db:migrate
-# Failure to do the following can cause a database uniqueness exception when submitting metadata for an upload
+# Failure to do the following can cause a database uniqueness exception when submitting metadata:
+# "UNIQUE constraint failed: permission_templates.admin_set_id"
 bundle exec rake hyrax:default_admin_set:create
 ```
 # Running locally (http://localhost:3000/)
